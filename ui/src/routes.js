@@ -94,6 +94,12 @@ const routes = {
         userData: { showAppSidebar: true },
     }),
 
+    "/settings/api-keys": wrap({
+        asyncComponent: () => import("@/components/settings/PageApiKeys.svelte"),
+        conditions: [(_) => ApiClient.authStore.isValid],
+        userData: { showAppSidebar: true },
+    }),
+
     // ---------------------------------------------------------------
     // Records email confirmation actions
     // ---------------------------------------------------------------
