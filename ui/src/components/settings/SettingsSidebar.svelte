@@ -48,6 +48,15 @@
             <i class="ri-time-line" aria-hidden="true"></i>
             <span class="txt">Crons</span>
         </a>
+        <a
+            href="/settings/api-keys"
+            class="sidebar-list-item"
+            use:active={{ path: "/settings/api-keys/?.*" }}
+            use:link
+        >
+            <i class="ri-key-2-line" aria-hidden="true" />
+            <span class="txt">API keys</span>
+        </a>
 
         {#if !$hideControls}
             <div class="sidebar-title">
